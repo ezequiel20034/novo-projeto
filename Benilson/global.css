@@ -1,0 +1,21 @@
+:root{
+    /* ----CORES---- */
+    --color-primary-blue10: #0f8cc51a;
+    --color-blue: #1090cb;
+    --color-white: #ffffff;   
+    --color-black: #000000;
+    --color-gray: #5C5C5C;
+
+      /* Fontes */
+    --font-h1: 35px;
+    --font-h2: 30px;
+    --font-h3: 25px;
+    --font-h4: 18px;
+    --font-body1: 16px;
+    --font-body2: 14px;
+   
+
+    --font-title: "Poppins", sans-serif;
+    --font-body: "Poppins", sans-serif;
+}
+
